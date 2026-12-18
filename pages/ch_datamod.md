@@ -2120,7 +2120,7 @@ In the C++ Toolkit, many types defined in the seqfeat ASN.1 module are extended 
 
 A sequence feature (Seq-feat) is a block of structured data (SeqFeatData) explicitly attached to a region of a Bioseq through one or two Seq-locs (see Sequence Locations and Identifiers). The Seq-feat itself can carry information common to all features, as well as serving as the junction between the SeqFeatData and Seq-loc(s). Since a Seq-feat references a Bioseq through an explicit Seq-loc, a Seq-feat is an entity which can stand alone, or be moved between contexts without loss of information. Thus, information ABOUT Bioseqs can be created, exchanged, and compared independently from the Bioseq itself. This is an important attribute of the NCBI data model.
 
-A feature table is a set of Seq-feat gathered together within a Seq-annot (see [Biological Sequences](#ch_datamod._Biological_Sequences)). The Seq-annot allows the features to be attributed to a source and be associated with a title or comment. Seq-feats are normally exchanged "packaged" into a feature table.
+A feature table is a set of Seq-feat gathered together within a Seq-annot (see [Biological Sequences](#ch_datamod._Biological_Sequences)). The Seq-annot allows the features to be attributed to a source and be associated with a title or comment. Seq-feats are normally exchanged "packaged" into a feature table. (Note: there is no guarantee that the features in the table will come in any particular order!)
 
 <a name="ch_datamod.Seqfeat_Structure_of"></a>
 
